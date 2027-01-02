@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sıfırdan yapay zekâ, beş adımda — Sınırsız Üniversite</title>
+<meta name="description" content="Kovandaki ücretsiz ve Türkçe dersleri sıraya dizdik. Ortadan başla, peteklere sırayla dokun: her biri neden orada olduğunu, kimin ürettiğini ve nereye gideceğini söyler.">
+<meta name="theme-color" content="#FFD400">
+<meta name="color-scheme" content="only light">
+<script>if(/SamsungBrowser/.test(navigator.userAgent)||/[?&]gorunum=samsung/.test(location.search))document.documentElement.className="sam";</script>
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="fontlar/font.css">
+<meta property="og:title" content="Sıfırdan yapay zekâ, beş adımda">
+<meta property="og:description" content="Kovandaki ücretsiz ve Türkçe dersleri sıraya dizdik. Ortadan başla, peteklere sırayla dokun: her biri neden orada olduğunu, kimin ürettiğini ve nereye gideceğini söyler.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<link rel="canonical" href="https://sinirsizuniversite.net/sifirdan-yapay-zeka.html">
+<meta property="og:url" content="https://sinirsizuniversite.net/sifirdan-yapay-zeka.html">
+<meta property="og:image" content="https://sinirsizuniversite.net/onizleme.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:only light;--petek:#FFD400;--kovan:#2B2118;--zemin:#FFFBDE;--kart:#fff;--soluk:#5C5347;--vurgu:#7A4E0B;--kenar:#E9DFC2;--bos:#FFF3B8;--teal:#137a78;--w:min(25vw,128px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--zemin);color:var(--kovan);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;
+background-image:url("data:image/svg+xml,%3Csvg width='56' height='100' viewBox='0 0 56 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%23F2E48C' stroke-width='1.5'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%23F2E48C' stroke-width='1.5'/%3E%3C/svg%3E")}
+header{background:var(--kovan);color:#FFF6D6;padding:8px 16px}
+header div{max-width:1240px;margin:auto;display:flex;align-items:center;gap:10px}
+header a{display:flex;align-items:center;gap:10px;min-height:44px;color:inherit;text-decoration:none;font:600 19px Fraunces,serif}
+header a:focus-visible{outline:3px solid var(--petek);outline-offset:2px}
+.lh{width:34px;height:38px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--petek);color:var(--kovan);display:grid;place-items:center}
+header small{margin-left:auto;font:13px Manrope,sans-serif;opacity:.8}
+main{max-width:1240px;margin:auto;padding:22px 16px 30px}
+h1{font:700 clamp(30px,5vw,46px)/1.05 Fraunces,serif;margin:0 0 6px}
+.alt{color:var(--soluk);margin:0 0 18px;max-width:64ch}
+.yer{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:center}
+@media(max-width:820px){.yer{grid-template-columns:minmax(0,1fr)}}
+.harita{position:relative;width:calc(var(--w)*3.2);height:calc(var(--w)*1.1547*2.65);margin:auto}
+.hx{position:absolute;left:50%;top:50%;width:var(--w);height:calc(var(--w)*1.1547);
+clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);border:0;padding:10px 12px;
+display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;transform:translate(calc(-50% + var(--tx,0px)),calc(-50% + var(--ty,0px))) scale(var(--s,1));cursor:pointer;
+background:var(--kovan);font:600 clamp(11px,1.6vw,13px)/1.2 Manrope,sans-serif;color:var(--kovan);transition:transform .15s}
+.hx::before{content:"";position:absolute;inset:3px;clip-path:inherit;background:var(--petek);z-index:-1}
+.hx{isolation:isolate}
+.hx b{font:700 clamp(18px,3vw,24px)/1 Fraunces,serif}
+.hx:hover,.hx:focus-visible{--s:1.06}
+.hx:focus-visible{outline:none;background:var(--teal)}
+.orta:hover{--s:1}
+.hx.yan::before,.hx.kapali::before{background:var(--bos)}
+.hx.bitti::before{background:#FFE680}
+.hx[aria-pressed=true]{background:var(--teal);color:var(--petek)}
+.hx[aria-pressed=true]::before{background:var(--kovan)}
+.hx.bitti b::after{content:" ✓"}
+.hx em{font:600 11px/1.1 Manrope,sans-serif}
+.orta{cursor:default;padding:6px}
+.orta::before{background:#FFFDF3}
+.orta img{width:62%;height:auto;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.orta span{font:700 clamp(12px,1.8vw,15px)/1.1 Fraunces,serif}
+.kart{background:var(--kart);border:2px solid var(--kovan);border-radius:18px;padding:20px 22px;box-shadow:6px 6px 0 var(--petek);scroll-margin-top:12px}
+.kart .no{font:600 14px Manrope,sans-serif;color:var(--vurgu);margin:0}
+.kart h2{font:700 clamp(22px,3vw,30px)/1.1 Fraunces,serif;margin:4px 0 6px}
+.uret{margin:0 0 12px;color:var(--soluk);font-size:15px}
+.neden{background:#FFF6D6;border-radius:12px;padding:10px 14px;margin:0 0 12px}
+.neden strong{display:block;font-size:13px;color:var(--vurgu)}
+.bakim{border:1px dashed var(--vurgu);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:15px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0 0 14px;font-size:15px}
+dt{color:var(--soluk)}dd{margin:0}
+.atif{font-size:13px;color:var(--soluk);border-top:1px solid var(--kenar);padding-top:10px;margin:12px 0 0;overflow-wrap:anywhere}
+.dug{display:flex;flex-wrap:wrap;gap:10px}
+.dug a,.dug button{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;font:700 15px Manrope,sans-serif;text-decoration:none;border:2px solid var(--kovan);cursor:pointer}
+.dug a{background:var(--kovan);color:#FFF6D6}.dug button{background:#fff;color:var(--kovan)}
+.dug :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.yanlar{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:10px}
+.yanlar li{border:1px solid var(--kenar);border-radius:12px;padding:10px 12px;font-size:15px}
+.yanlar li.eksik{border-style:dashed;background:#FFFDF3}
+.yanlar a{color:var(--vurgu);font-weight:700}
+.not{margin:22px auto 0;max-width:820px;font-size:13px;color:var(--soluk);text-align:center}
+.don{text-align:center;margin:10px 0 0}.don a{display:inline-flex;align-items:center;min-height:44px;color:var(--vurgu);font-weight:700}
+@media(prefers-reduced-motion:reduce){.hx{transition:none}}
+/* Koyu mod, Samsung İnternet: ana sayfadaki kuralın aynısı (sablon.html). Sarı zemin SVG path ile, üstündeki koyu yazı yazı biçiminde kesilmiş zeminle çizilir.
+   Kalan açık zeminleri yazılarıyla birlikte Samsung kendisi çevirir; parlak kalacak çizgi deseni orada kalkar ki yazıyı bozmasın. */
+.sam body{background-image:none}
+.sam .hx:not(.orta):not([aria-pressed=true])::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' preserveAspectRatio='none'%3E%3Cpath d='M0 0h9v9H0z' fill='%23FFD400'/%3E%3C/svg%3E") 0 0/100% 100%}
+.sam .hx.yan:not([aria-pressed=true])::before,.sam .hx.kapali:not([aria-pressed=true])::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' preserveAspectRatio='none'%3E%3Cpath d='M0 0h9v9H0z' fill='%23FFF3B8'/%3E%3C/svg%3E") 0 0/100% 100%}
+.sam .hx.bitti:not([aria-pressed=true])::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' preserveAspectRatio='none'%3E%3Cpath d='M0 0h9v9H0z' fill='%23FFE680'/%3E%3C/svg%3E") 0 0/100% 100%}
+.sam .hx:not(.orta):not([aria-pressed=true]) b,.sam .hx:not(.orta):not([aria-pressed=true]) span,.sam .hx:not(.orta):not([aria-pressed=true]) em{background:#2B2118;-webkit-background-clip:text;background-clip:text;color:transparent}
+.sam .hx:not(.orta) span{padding-block:.2em;margin-block:-.2em}
+</style>
+</head>
+<body>
+<header><div><a href="./"><span class="lh" aria-hidden="true">S</span>Sınırsız Üniversite</a><small>Öğrenme yolları</small></div></header>
+<main>
+<h1>Sıfırdan yapay zekâ, beş adımda</h1>
+<p class="alt">Kovandaki ücretsiz ve Türkçe dersleri sıraya dizdik. Ortadan başla, peteklere sırayla dokun: her biri neden orada olduğunu, kimin ürettiğini ve nereye gideceğini söyler.</p>
+<div class="yer">
+<div class="harita" id="harita"></div>
+<article class="kart" id="kart" aria-live="polite"><noscript>Bu sayfa için tarayıcında JavaScript açık olmalı.</noscript></article>
+</div>
+<p class="not">Bu yol bir yönlendirmedir. Sınırsız Üniversite bir yükseköğretim kurumu değildir, diploma ya da sertifika vermez. Dersler onları üreten kurumlarındır, belge veren varsa o kurumdur.</p>
+<p class="don"><a href="./">← Kovana dön</a></p>
+</main>
+<script>
+{
+// Adımların bağlantısı, atıfı ve açık olup olmadığı kart verisinden gelir; link denetimi bir dersi gizlerse adım yerinde kalır, durumu yazar
+const Y = {"kimlik": "sifirdan-yapay-zeka", "orta": "Yapay zekâ", "adimlar": [{"kart": "K804", "ad": "Yapay Zekâ Okuryazarlığı", "kisa": "Okuryazarlık", "uret": "MEB Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü, HEMBA", "neden": "Kod yazmadan önce yapay zekânın ne olduğunu, risklerini, etiğini ve ona nasıl soru sorulacağını öğrenirsin; sonraki her adım bu zemine basar.", "icerik": "4 bölüm, 16 konu, yaklaşık 1 saat 45 dakika video", "giris": "e-Devlet ile, kendi hızında", "durum": "acik", "link": "https://www.hemba.gov.tr/egitim-detay/yapay-zeka-okuryazarligi-2188", "ucret": "Ücretsiz", "atif": "", "ulasilamadi": false}, {"kart": "K802", "ad": "Python ile Yapay Zekâya Giriş", "kisa": "Python", "uret": "MEB Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü, HEMBA", "neden": "Değişkenden fonksiyona Python’u sıfırdan verir ve öğrenme türlerini tanıtır; sonraki adımlar kod okuyup yazmanı ister.", "icerik": "Python temelleri, öğrenme türleri, makine öğrenmesi kütüphaneleri", "giris": "e-Devlet ile, kendi hızında", "durum": "acik", "link": "https://www.hemba.gov.tr/egitim-detay/python-ile-yapay-zekaya-giris-2789", "ucret": "Ücretsiz", "atif": "", "ulasilamadi": false}, {"kart": "K714", "ad": "Doğrusal Cebir", "kisa": "Matematik", "uret": "Khan Academy Türkçe", "neden": "Vektör ve matris, makine öğrenmesinin dilidir; modellerin içini anlamak için bu halkayı atlamamak gerekir.", "icerik": "3 ünite: vektörler ve uzay, matris dönüşümleri, koordinat sistemleri", "giris": "Açık, üyelik gerekmiyor", "durum": "acik", "link": "https://tr.khanacademy.org/math/linear-algebra", "ucret": "Ücretsiz", "atif": "Note: All Khan Academy content is available for free at www.khanacademy.org", "ulasilamadi": false}, {"kart": "K803", "ad": "Yapay Zekâ Uygulamaları", "kisa": "Uygulama", "uret": "MEB Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü, HEMBA", "neden": "Veri bilimi, istatistik, makine öğrenmesi ve derin öğrenmeyi projelerle birleştirir; öğrendiklerini ilk kez gerçek bir işe dökersin.", "icerik": "Veri setleri, grafikler, istatistik, makine ve derin öğrenme, projeler", "giris": "e-Devlet ile, kendi hızında", "durum": "acik", "link": "https://www.hemba.gov.tr/egitim-detay/yapay-zeka-uygulamalari-161", "ucret": "Ücretsiz", "atif": "", "ulasilamadi": false}, {"kart": "K907", "ad": "Makine Öğrenmesi Hızlandırılmış Kursu", "kisa": "Derinleş", "uret": "Google", "neden": "Regresyondan sinir ağlarına, büyük dil modellerine ve adil sistemlere uzanan en teknik adım; yolun sonunda modelleri kendin kurabilirsin.", "icerik": "4 bölüm: modeller, veri, ileri modeller, gerçek dünyada makine öğrenmesi", "giris": "Açık; Türkçesi makine çevirisi, terimlerde hata olabilir", "durum": "acik", "link": "https://developers.google.com/machine-learning/crash-course?hl=tr", "ucret": "Ücretsiz", "atif": "", "ulasilamadi": false}], "yan": [{"kart": "K906", "ad": "Python Öğreticisi", "uret": "Python Software Foundation", "not": "İkinci adımın yanında başvuru kitabı; biraz programlama bilenler için yazılmış.", "acik": true, "link": "https://docs.python.org/tr/3/tutorial/index.html"}, {"kart": "K767", "etiket": "Gizli mücevher", "ad": "Yapay Zekâ", "uret": "Doç. Dr. Mehmet Serdar Güzel, Ankara Üniversitesi", "not": "Yüksek lisans dersinin 12 haftası.", "bakim": "Yüksek lisans dersinin 12 haftası; site açılınca altıncı kat olur.", "acik": false}], "eksik": "Türkçe, açık ve başlangıç düzeyinde bir olasılık ve istatistik dersi. Bulunca üçüncü adımın yanına girer."};
+const A = Y.adimlar, H = document.getElementById("harita"), K = document.getElementById("kart");
+// sıralar: sol üst, sağ üst, sağ, sağ alt, sol alt; yan petek solda
+const POZ = [[-.53,-.795],[.53,-.795],[1.06,0],[.53,.795],[-.53,.795]], YPOZ = [-1.06,0];
+let sec = 0, bitti = {};
+try{ bitti = JSON.parse(localStorage.getItem("su-yol-" + Y.kimlik) || "{}") || {}; }catch(e){}
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function yerles(){
+  const w = H.clientWidth / 3.2, hh = w * 1.1547;
+  const at = (el, x, y) => { el.style.setProperty("--tx", x*w + "px"); el.style.setProperty("--ty", y*hh + "px"); };
+  H.querySelectorAll(".hx").forEach(el => { const i = el.dataset.i; if(i === "o") at(el, 0, 0); else if(i === "y") at(el, ...YPOZ); else at(el, ...POZ[+i]); });
+}
+const DURUM = {bakimda: "bakımda", yenileniyor: "yenileniyor"};
+function ciz(){
+  H.innerHTML = `<div class="hx orta" data-i="o"><img src="kasif.png" alt="Kâşif, kask lambalı ve büyüteçli arı"><span>${esc(Y.orta)}</span></div>` +
+  A.map((a, i) => `<button type="button" class="hx${bitti[a.kart] ? " bitti" : ""}${DURUM[a.durum] ? " kapali" : ""}" data-i="${i}" aria-pressed="${sec === i}" aria-label="Adım ${i+1}: ${esc(a.ad || a.kisa)}${DURUM[a.durum] ? ", " + DURUM[a.durum] : ""}"><b>${i+1}</b><span>${esc(a.kisa)}</span>${DURUM[a.durum] ? `<em>${DURUM[a.durum]}</em>` : ""}</button>`).join("") +
+  `<button type="button" class="hx yan" data-i="y" aria-pressed="${sec === "y"}" aria-label="Yan petekler ve eksik halka"><b>+</b><span>Yan petekler</span></button>`;
+  yerles();
+  K.innerHTML = sec === "y" ? yanKart() : adimKart(A[sec], sec);
+}
+function adimKart(a, i){
+  const acik = a.durum === "acik", no = `<p class="no">Adım ${i+1} / ${A.length}</p>`, neden = `<p class="neden"><strong>Neden burada?</strong>${esc(a.neden)}</p>`;
+  const son = i < A.length - 1 ? '<button type="button" id="son">Sonraki adım</button>' : "";
+  if(a.durum === "yenileniyor") return `${no}<h2>${esc(a.kisa)}</h2>${neden}<p class="bakim">Bu adımın dersi kovandan kalktı, yerine yenisini arıyoruz. Şimdilik ${son ? "sonraki adımla devam edebilirsin" : "yolun öbür adımlarına bakabilirsin"}.</p><div class="dug">${son}</div>`;
+  const uyari = !acik ? `Dersin sayfası şu an açılmıyor. Açılınca bağlantısı burada yeniden görünür; şimdilik ${son ? "sonraki adımla devam edebilirsin" : "yolun öbür adımlarına bakabilirsin"}.` : a.ulasilamadi ? "Son denetimde dersin sayfasına ulaşamadık. Açılmazsa biraz sonra yeniden dene." : "";
+  return `${no}<h2>${esc(a.ad)}</h2><p class="uret">Üreten: ${esc(a.uret)}</p>${neden}
+  <dl><dt>İçerik</dt><dd>${esc(a.icerik)}</dd><dt>Giriş</dt><dd>${esc(a.giris)}</dd><dt>Ücret</dt><dd>${esc(a.ucret)}</dd></dl>${uyari ? `<p class="bakim">${uyari}</p>` : ""}
+  <div class="dug">${acik ? `<a href="${esc(a.link)}" target="_blank" rel="noopener">Derse git</a>` : ""}<button type="button" id="bit">${bitti[a.kart] ? "Bitirdim işaretini kaldır" : "Bitirdim"}</button>${son}</div>
+  <p class="atif">${a.atif ? "Kaynağın istediği atıf: " + esc(a.atif) : "Kaynak: " + esc(a.ad) + ". " + esc(a.uret) + "."}</p>`;
+}
+function yanKart(){
+  return `<p class="no">Yolun kenarında</p><h2>Yan petekler</h2><p class="uret">Sıraya girmeyen ama işine yarayacak dersler</p>
+  <ul class="yanlar">${Y.yan.map(y => y.acik
+    ? `<li>${y.etiket ? `<strong>${esc(y.etiket)}:</strong> ` : ""}<a href="${esc(y.link)}" target="_blank" rel="noopener">${esc(y.ad)}</a>, ${esc(y.uret)}. ${esc(y.not)}</li>`
+    : `<li class="eksik"><strong>${esc(y.etiket)}, bakımda:</strong> ${esc(y.ad)}, ${esc(y.uret)}. ${esc(y.bakim)}</li>`).join("")}
+  ${Y.eksik ? `<li class="eksik"><strong>Eksik halka:</strong> ${esc(Y.eksik)}</li>` : ""}</ul>`;
+}
+H.addEventListener("click", e => {
+  const b = e.target.closest("button.hx"); if(!b) return;
+  const i = b.dataset.i; sec = i === "y" ? "y" : +i; ciz(); H.querySelector(`[data-i="${i}"]`).focus({preventScroll: true});
+  if(innerWidth < 820) K.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth", block: "start"});
+});
+K.addEventListener("click", e => {
+  if(e.target.id === "bit"){ const id = A[sec].kart; if(bitti[id]) delete bitti[id]; else bitti[id] = 1; try{ localStorage.setItem("su-yol-" + Y.kimlik, JSON.stringify(bitti)); }catch(x){} ciz(); K.querySelector("#bit").focus(); }
+  if(e.target.id === "son"){ sec = Math.min(sec + 1, A.length - 1); ciz(); H.querySelector(`[data-i="${sec}"]`).focus({preventScroll: innerWidth < 820}); }
+});
+if(window.ResizeObserver) new ResizeObserver(yerles).observe(H);
+ciz();
+}
+</script>
+<script data-goatcounter="https://snrszuni.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
